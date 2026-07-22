@@ -23,8 +23,17 @@ Provide:
 2. Matching skills
 3. Missing skills
 4. Strengths
-5. Weaknesses
-6. Suggestions for improvement
+5. Suggestions for improvement
+
+IMPORTANT:
+
+Return ONLY valid JSON.
+
+Do not include markdown.
+Do not include code fences.
+Do not include explanations.
+
+The response must conform to the provided response schema.
 
 Resume
 -------

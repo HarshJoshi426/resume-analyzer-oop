@@ -1,5 +1,14 @@
-class Report:
+from pydantic import BaseModel, Field
 
-    def __init__(self, task: str, response: str):
-        self.task = task
-        self.response = response
+
+class ResumeReviewReport(BaseModel):
+
+    ats_score: int = Field(..., ge=0, le=100)
+
+    matching_skills: list[str]
+
+    missing_skills: list[str]
+
+    strengths: list[str]
+
+    suggestions: list[str]
