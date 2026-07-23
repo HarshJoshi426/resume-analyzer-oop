@@ -1,3 +1,4 @@
+import os
 import requests
 
 from models.reports.resume_review_report import ResumeReviewReport
@@ -5,7 +6,10 @@ from models.reports.resume_review_report import ResumeReviewReport
 
 class APIClient:
 
-    BASE_URL = "http://127.0.0.1:8000"
+    BASE_URL = os.getenv(
+        "API_URL",
+        "http://127.0.0.1:8000"
+    )
 
     def analyze(
         self,
